@@ -1080,7 +1080,7 @@
     "group": "College Park Towers",
     "name": "College Park Towers 2",
     "site_type": "Senior Site",
-    "address": "5201 Eggleston Ave, Orlando, FL 32810",
+    "address": "5212 Eggleston Ave, Orlando, FL 32810",
     "state": "FL",
     "phone": "407-291-1543",
     "units_total": 68,
@@ -2485,7 +2485,7 @@
     "survey_completed": true
   },
   {
-    "code": "HSV",
+    "code": "HSVR",
     "group": null,
     "name": "Hopewell Senior Village",
     "site_type": "Senior Site",
@@ -2556,16 +2556,16 @@
   },
   {
     "code": "JFNO",
-    "group": "Jefferson Senior Apartments",
+    "group": null,
     "name": "Jefferson Senior Apartments",
     "site_type": "Senior Site",
     "address": "1514 W Marshall Street, Norristown, PA 19403",
     "state": "PA",
     "phone": "610-539-4844",
-    "units_total": 164,
+    "units_total": 200,
     "unit_mix": {
       "Efficiency": 92,
-      "1-bedroom": 68,
+      "1-bedroom": 104,
       "2-bedroom": 4
     },
     "unit_sqft": {
@@ -2592,37 +2592,6 @@
       "Community Room",
       "Laundry Room",
       "On-Site Library"
-    ],
-    "other_amenities": [],
-    "survey_completed": true
-  },
-  {
-    "code": "JFNO",
-    "group": "Jefferson Senior Apartments",
-    "name": "Jefferson Senior Apartments (East)",
-    "site_type": "Senior Site",
-    "address": "1514 W Marshall Street, Norristown, PA 19403",
-    "state": "PA",
-    "phone": "610-539-4844",
-    "units_total": 36,
-    "unit_mix": {
-      "1-bedroom": 36
-    },
-    "unit_sqft": {
-      "1-bedroom": {
-        "min": 539,
-        "max": 539
-      }
-    },
-    "market_rate_units": "None",
-    "ada_units": "None",
-    "disability_pct": "No",
-    "utilities": "Partial: Water, Sewer, Trash. Electricity not covered",
-    "service_coordinator": "Yes",
-    "fair_housing_logo": "House Only",
-    "amenities": [
-      "Community Room",
-      "Laundry Room"
     ],
     "other_amenities": [],
     "survey_completed": true
@@ -3662,7 +3631,7 @@
     "survey_completed": true
   },
   {
-    "code": "PTB",
+    "code": "PTBR",
     "group": null,
     "name": "PT Bosley Estates",
     "site_type": "Senior Site",

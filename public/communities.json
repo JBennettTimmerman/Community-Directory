@@ -1103,7 +1103,7 @@
         "other": [
           "Dog Park"
         ],
-        "addr": "5201 Eggleston Ave, Orlando, FL 32810",
+        "addr": "5212 Eggleston Ave, Orlando, FL 32810",
         "label": "2"
       }
     ]
@@ -2520,7 +2520,7 @@
     ]
   },
   {
-    "code": "HSV",
+    "code": "HSVR",
     "name": "Hopewell Senior Village",
     "addr": "4558 McMillan Avenue, St. Louis, MO 63108",
     "state": "MO",
@@ -2603,7 +2603,7 @@
     "b": [
       {
         "phone": "610-539-4844",
-        "total": 164,
+        "total": 200,
         "mix": [
           [
             "Efficiency",
@@ -2612,7 +2612,7 @@
           ],
           [
             "1-bedroom",
-            68,
+            104,
             "540"
           ],
           [
@@ -2633,32 +2633,7 @@
           "On-Site Library"
         ],
         "other": [],
-        "addr": "1514 W Marshall Street, Norristown, PA 19403",
         "label": "Main"
-      },
-      {
-        "phone": "610-539-4844",
-        "total": 36,
-        "mix": [
-          [
-            "1-bedroom",
-            36,
-            "539"
-          ]
-        ],
-        "mr": "None",
-        "ada": "None",
-        "dis": "No",
-        "util": "Partial: Water, Sewer, Trash. Electricity not covered",
-        "sc": "Yes",
-        "resp": true,
-        "am": [
-          "Community Room",
-          "Laundry Room"
-        ],
-        "other": [],
-        "addr": "1514 W Marshall Street, Norristown, PA 19403",
-        "label": "East"
       }
     ]
   },
@@ -3759,7 +3734,7 @@
     ]
   },
   {
-    "code": "PTB",
+    "code": "PTBR",
     "name": "PT Bosley Estates",
     "addr": "4301 Warne Avenue, St. Louis, MO 63107",
     "state": "MO",
