@@ -92,7 +92,7 @@
     "market_rate_units": "None",
     "ada_units": "None",
     "disability_pct": "No",
-    "utilities": "Paid Utilities",
+    "utilities": "Full utilities",
     "service_coordinator": "No",
     "fair_housing_logo": "House Only",
     "amenities": [
@@ -526,10 +526,15 @@
     "unit_mix": {
       "1-bedroom": 61
     },
-    "unit_sqft": {},
+    "unit_sqft": {
+      "1-bedroom": {
+        "min": 525,
+        "max": 525
+      }
+    },
     "market_rate_units": "None",
     "ada_units": "Yes",
-    "disability_pct": null,
+    "disability_pct": "No",
     "utilities": "Partial: Water, Sewer, Trash. Electricity not covered",
     "service_coordinator": "No",
     "fair_housing_logo": "Wheelchair & House",
@@ -900,7 +905,7 @@
     "market_rate_units": "None",
     "ada_units": "None",
     "disability_pct": "No",
-    "utilities": "Paid Utilities",
+    "utilities": "Full utilities",
     "service_coordinator": "Yes",
     "fair_housing_logo": "House Only",
     "amenities": [
@@ -1442,7 +1447,7 @@
     "market_rate_units": "None",
     "ada_units": "None",
     "disability_pct": "No",
-    "utilities": "Paid Utilities",
+    "utilities": "Full utilities",
     "service_coordinator": "Yes",
     "fair_housing_logo": "House Only",
     "amenities": [
@@ -1511,15 +1516,19 @@
         "max": 500
       }
     },
-    "market_rate_units": null,
-    "ada_units": null,
-    "disability_pct": null,
-    "utilities": null,
-    "service_coordinator": null,
-    "fair_housing_logo": null,
-    "amenities": [],
+    "market_rate_units": "None",
+    "ada_units": "Yes (12 units)",
+    "disability_pct": "No",
+    "utilities": "Full utilities",
+    "service_coordinator": "no",
+    "fair_housing_logo": "House Only",
+    "amenities": [
+      "Community Room",
+      "Laundry Room",
+      "Off-Street Parking"
+    ],
     "other_amenities": [],
-    "survey_completed": false
+    "survey_completed": true
   },
   {
     "code": "ES",
@@ -2402,10 +2411,15 @@
     "market_rate_units": null,
     "ada_units": null,
     "disability_pct": null,
-    "utilities": null,
+    "utilities": "Full utilities",
     "service_coordinator": "Yes",
     "fair_housing_logo": null,
-    "amenities": [],
+    "amenities": [
+      "Community Room",
+      "Laundry Room",
+      "Off-Street Parking",
+      "Media Room"
+    ],
     "other_amenities": [],
     "survey_completed": true
   },
@@ -2547,10 +2561,15 @@
     "market_rate_units": null,
     "ada_units": null,
     "disability_pct": null,
-    "utilities": null,
+    "utilities": "Full utilities",
     "service_coordinator": "Yes",
     "fair_housing_logo": null,
-    "amenities": [],
+    "amenities": [
+      "Community Room",
+      "Laundry Room",
+      "Off-Street Parking",
+      "Media Room"
+    ],
     "other_amenities": [],
     "survey_completed": true
   },
@@ -2622,10 +2641,14 @@
     "market_rate_units": null,
     "ada_units": null,
     "disability_pct": null,
-    "utilities": null,
+    "utilities": "Full utilities",
     "service_coordinator": "Yes",
     "fair_housing_logo": null,
-    "amenities": [],
+    "amenities": [
+      "Community Room",
+      "Laundry Room",
+      "Off-Street Parking"
+    ],
     "other_amenities": [],
     "survey_completed": true
   },
@@ -2660,12 +2683,17 @@
     "market_rate_units": null,
     "ada_units": null,
     "disability_pct": null,
-    "utilities": null,
-    "service_coordinator": null,
+    "utilities": "Full utilities",
+    "service_coordinator": "no",
     "fair_housing_logo": null,
-    "amenities": [],
+    "amenities": [
+      "Community Room",
+      "Laundry Room",
+      "Off-Street Parking",
+      "Media Room"
+    ],
     "other_amenities": [],
-    "survey_completed": false
+    "survey_completed": true
   },
   {
     "code": "KEN",
@@ -2885,7 +2913,7 @@
     "ada_units": null,
     "disability_pct": null,
     "utilities": "Full utilities",
-    "service_coordinator": null,
+    "service_coordinator": "No",
     "fair_housing_logo": "House Only",
     "amenities": [
       "Community Room",
@@ -3255,15 +3283,19 @@
         "max": 500
       }
     },
-    "market_rate_units": null,
-    "ada_units": null,
-    "disability_pct": null,
-    "utilities": null,
-    "service_coordinator": null,
-    "fair_housing_logo": null,
-    "amenities": [],
+    "market_rate_units": "None",
+    "ada_units": "Yes",
+    "disability_pct": "10%",
+    "utilities": "Full utilities",
+    "service_coordinator": "No",
+    "fair_housing_logo": "Wheelchair & House",
+    "amenities": [
+      "Community Room",
+      "Laundry Room",
+      "Off-Street Parking"
+    ],
     "other_amenities": [],
-    "survey_completed": false
+    "survey_completed": true
   },
   {
     "code": "NNV",
@@ -3314,7 +3346,7 @@
     "market_rate_units": "None",
     "ada_units": "None",
     "disability_pct": "No",
-    "utilities": "Paid Utilities",
+    "utilities": "Full utilities",
     "service_coordinator": "Yes",
     "fair_housing_logo": "House Only",
     "amenities": [
@@ -3438,7 +3470,11 @@
     "utilities": null,
     "service_coordinator": "Yes",
     "fair_housing_logo": null,
-    "amenities": [],
+    "amenities": [
+      "Community Room",
+      "Laundry Room",
+      "Media Room"
+    ],
     "other_amenities": [],
     "survey_completed": true
   },
@@ -3684,11 +3720,15 @@
     "ada_units": null,
     "disability_pct": null,
     "utilities": null,
-    "service_coordinator": null,
+    "service_coordinator": "No",
     "fair_housing_logo": null,
-    "amenities": [],
+    "amenities": [
+      "Community Room",
+      "Laundry Room",
+      "Off-Street Parking"
+    ],
     "other_amenities": [],
-    "survey_completed": false
+    "survey_completed": true
   },
   {
     "code": "RBLP",
@@ -3755,11 +3795,43 @@
     "ada_units": null,
     "disability_pct": null,
     "utilities": null,
-    "service_coordinator": null,
+    "service_coordinator": "No",
     "fair_housing_logo": null,
-    "amenities": [],
+    "amenities": [
+      "Community Room",
+      "Laundry Room",
+      "Off-Street Parking",
+      "On-Site Library"
+    ],
     "other_amenities": [],
-    "survey_completed": false
+    "survey_completed": true
+  },
+  {
+    "code": "REID",
+    "group": null,
+    "name": "Reid Manor",
+    "site_type": "Senior Site",
+    "address": "228 Kingsley St, Buffalo, NY 14208",
+    "state": "NY",
+    "phone": "716-885-5455",
+    "units_total": 50,
+    "unit_mix": {
+      "1-bedroom": 50
+    },
+    "unit_sqft": {},
+    "market_rate_units": "None",
+    "ada_units": "None",
+    "disability_pct": null,
+    "utilities": null,
+    "service_coordinator": "Yes",
+    "fair_housing_logo": null,
+    "amenities": [
+      "Community Room",
+      "Laundry Room",
+      "Off-Street Parking"
+    ],
+    "other_amenities": [],
+    "survey_completed": true
   },
   {
     "code": "RBT",
@@ -4001,11 +4073,16 @@
     "ada_units": null,
     "disability_pct": null,
     "utilities": null,
-    "service_coordinator": null,
+    "service_coordinator": "No",
     "fair_housing_logo": null,
-    "amenities": [],
+    "amenities": [
+      "Community Room",
+      "Laundry Room",
+      "Off-Street Parking",
+      "Fitness Center"
+    ],
     "other_amenities": [],
-    "survey_completed": false
+    "survey_completed": true
   },
   {
     "code": "JAM",
@@ -4519,7 +4596,7 @@
     "market_rate_units": "Yes (1)",
     "ada_units": "5",
     "disability_pct": "No",
-    "utilities": "Partial: not listed",
+    "utilities": "Partial: ",
     "service_coordinator": "Yes",
     "fair_housing_logo": "Wheelchair & House",
     "amenities": [
@@ -4619,11 +4696,14 @@
     "ada_units": null,
     "disability_pct": null,
     "utilities": null,
-    "service_coordinator": null,
+    "service_coordinator": "No",
     "fair_housing_logo": null,
-    "amenities": [],
+    "amenities": [
+      "Community Room",
+      "Laundry Room"
+    ],
     "other_amenities": [],
-    "survey_completed": false
+    "survey_completed": true
   },
   {
     "code": "TRAV",
@@ -4725,15 +4805,18 @@
         "max": 446
       }
     },
-    "market_rate_units": null,
-    "ada_units": null,
-    "disability_pct": null,
-    "utilities": null,
-    "service_coordinator": null,
-    "fair_housing_logo": null,
-    "amenities": [],
+    "market_rate_units": "None",
+    "ada_units": "None",
+    "disability_pct": "10%",
+    "utilities": "Full utilities",
+    "service_coordinator": "No",
+    "fair_housing_logo": "House Only",
+    "amenities": [
+      "Community Room",
+      "Laundry Room"
+    ],
     "other_amenities": [],
-    "survey_completed": false
+    "survey_completed": true
   },
   {
     "code": "VIL",
@@ -4900,11 +4983,15 @@
     "ada_units": null,
     "disability_pct": null,
     "utilities": null,
-    "service_coordinator": null,
+    "service_coordinator": "No",
     "fair_housing_logo": null,
-    "amenities": [],
+    "amenities": [
+      "Community Room",
+      "Laundry Room",
+      "Off-Street Parking"
+    ],
     "other_amenities": [],
-    "survey_completed": false
+    "survey_completed": true
   },
   {
     "code": "WG1",
@@ -4935,7 +5022,11 @@
     "utilities": null,
     "service_coordinator": "Yes",
     "fair_housing_logo": null,
-    "amenities": [],
+    "amenities": [
+      "Community Room",
+      "Laundry Room",
+      "Off-Street Parking"
+    ],
     "other_amenities": [],
     "survey_completed": true
   },
@@ -4963,7 +5054,11 @@
     "utilities": null,
     "service_coordinator": "Yes",
     "fair_housing_logo": null,
-    "amenities": [],
+    "amenities": [
+      "Community Room",
+      "Laundry Room",
+      "Off-Street Parking"
+    ],
     "other_amenities": [],
     "survey_completed": true
   },
@@ -4996,7 +5091,11 @@
     "utilities": null,
     "service_coordinator": "Yes",
     "fair_housing_logo": null,
-    "amenities": [],
+    "amenities": [
+      "Community Room",
+      "Laundry Room",
+      "Off-Street Parking"
+    ],
     "other_amenities": [],
     "survey_completed": true
   },
@@ -5024,7 +5123,11 @@
     "utilities": null,
     "service_coordinator": "Yes",
     "fair_housing_logo": null,
-    "amenities": [],
+    "amenities": [
+      "Community Room",
+      "Laundry Room",
+      "Off-Street Parking"
+    ],
     "other_amenities": [],
     "survey_completed": true
   },
@@ -5087,7 +5190,11 @@
     "utilities": null,
     "service_coordinator": "Yes",
     "fair_housing_logo": null,
-    "amenities": [],
+    "amenities": [
+      "Community Room",
+      "Laundry Room",
+      "Off-Street Parking"
+    ],
     "other_amenities": [],
     "survey_completed": true
   },
@@ -5120,7 +5227,11 @@
     "utilities": null,
     "service_coordinator": "Yes",
     "fair_housing_logo": null,
-    "amenities": [],
+    "amenities": [
+      "Community Room",
+      "Laundry Room",
+      "Off-Street Parking"
+    ],
     "other_amenities": [],
     "survey_completed": true
   },
@@ -5148,7 +5259,11 @@
     "utilities": null,
     "service_coordinator": "Yes",
     "fair_housing_logo": null,
-    "amenities": [],
+    "amenities": [
+      "Community Room",
+      "Laundry Room",
+      "Off-Street Parking"
+    ],
     "other_amenities": [],
     "survey_completed": true
   },

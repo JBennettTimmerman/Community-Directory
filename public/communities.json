@@ -96,7 +96,7 @@
         "mr": "None",
         "ada": "None",
         "dis": "No",
-        "util": "Paid Utilities",
+        "util": "Full utilities",
         "sc": "No",
         "resp": true,
         "am": [
@@ -510,12 +510,12 @@
           [
             "1-bedroom",
             61,
-            null
+            "525"
           ]
         ],
         "mr": "None",
         "ada": "Yes",
-        "dis": null,
+        "dis": "No",
         "util": "Partial: Water, Sewer, Trash. Electricity not covered",
         "sc": "No",
         "resp": true,
@@ -890,7 +890,7 @@
         "mr": "None",
         "ada": "None",
         "dis": "No",
-        "util": "Paid Utilities",
+        "util": "Full utilities",
         "sc": "Yes",
         "resp": true,
         "am": [
@@ -1435,7 +1435,7 @@
         "mr": "None",
         "ada": "None",
         "dis": "No",
-        "util": "Paid Utilities",
+        "util": "Full utilities",
         "sc": "Yes",
         "resp": true,
         "am": [
@@ -1496,7 +1496,7 @@
     "addr": "4165 Ivanhoe Dr., Monroeville, PA 15146",
     "state": "PA",
     "type": "Senior Site",
-    "logo": null,
+    "logo": "House Only",
     "b": [
       {
         "phone": "412-856-7480",
@@ -1508,13 +1508,17 @@
             "500"
           ]
         ],
-        "mr": null,
-        "ada": null,
-        "dis": null,
-        "util": null,
-        "sc": null,
-        "resp": false,
-        "am": [],
+        "mr": "None",
+        "ada": "Yes (12 units)",
+        "dis": "No",
+        "util": "Full utilities",
+        "sc": "no",
+        "resp": true,
+        "am": [
+          "Community Room",
+          "Laundry Room",
+          "Off-Street Parking"
+        ],
         "other": [],
         "label": "Main"
       }
@@ -2431,10 +2435,15 @@
         "mr": null,
         "ada": null,
         "dis": null,
-        "util": null,
+        "util": "Full utilities",
         "sc": "Yes",
         "resp": true,
-        "am": [],
+        "am": [
+          "Community Room",
+          "Laundry Room",
+          "Off-Street Parking",
+          "Media Room"
+        ],
         "other": [],
         "label": "Main"
       }
@@ -2584,10 +2593,15 @@
         "mr": null,
         "ada": null,
         "dis": null,
-        "util": null,
+        "util": "Full utilities",
         "sc": "Yes",
         "resp": true,
-        "am": [],
+        "am": [
+          "Community Room",
+          "Laundry Room",
+          "Off-Street Parking",
+          "Media Room"
+        ],
         "other": [],
         "label": "Main"
       }
@@ -2663,10 +2677,14 @@
         "mr": null,
         "ada": null,
         "dis": null,
-        "util": null,
+        "util": "Full utilities",
         "sc": "Yes",
         "resp": true,
-        "am": [],
+        "am": [
+          "Community Room",
+          "Laundry Room",
+          "Off-Street Parking"
+        ],
         "other": [],
         "label": "Main"
       }
@@ -2703,10 +2721,15 @@
         "mr": null,
         "ada": null,
         "dis": null,
-        "util": null,
-        "sc": null,
-        "resp": false,
-        "am": [],
+        "util": "Full utilities",
+        "sc": "no",
+        "resp": true,
+        "am": [
+          "Community Room",
+          "Laundry Room",
+          "Off-Street Parking",
+          "Media Room"
+        ],
         "other": [],
         "label": "Main"
       }
@@ -2940,7 +2963,7 @@
         "ada": null,
         "dis": null,
         "util": "Full utilities",
-        "sc": null,
+        "sc": "No",
         "resp": true,
         "am": [
           "Community Room",
@@ -3319,7 +3342,7 @@
     "addr": "1100 4th Ave S, Glasgow, MT 59230",
     "state": "MT",
     "type": "Senior Site",
-    "logo": null,
+    "logo": "Wheelchair & House",
     "b": [
       {
         "phone": "406-228-4306",
@@ -3331,13 +3354,17 @@
             "500"
           ]
         ],
-        "mr": null,
-        "ada": null,
-        "dis": null,
-        "util": null,
-        "sc": null,
-        "resp": false,
-        "am": [],
+        "mr": "None",
+        "ada": "Yes",
+        "dis": "10%",
+        "util": "Full utilities",
+        "sc": "No",
+        "resp": true,
+        "am": [
+          "Community Room",
+          "Laundry Room",
+          "Off-Street Parking"
+        ],
         "other": [],
         "label": "Main"
       }
@@ -3399,7 +3426,7 @@
         "mr": "None",
         "ada": "None",
         "dis": "No",
-        "util": "Paid Utilities",
+        "util": "Full utilities",
         "sc": "Yes",
         "resp": true,
         "am": [
@@ -3529,7 +3556,11 @@
         "util": null,
         "sc": "Yes",
         "resp": true,
-        "am": [],
+        "am": [
+          "Community Room",
+          "Laundry Room",
+          "Media Room"
+        ],
         "other": [],
         "label": "Main"
       }
@@ -3789,9 +3820,13 @@
         "ada": null,
         "dis": null,
         "util": null,
-        "sc": null,
-        "resp": false,
-        "am": [],
+        "sc": "No",
+        "resp": true,
+        "am": [
+          "Community Room",
+          "Laundry Room",
+          "Off-Street Parking"
+        ],
         "other": [],
         "label": "Main"
       }
@@ -3864,9 +3899,48 @@
         "ada": null,
         "dis": null,
         "util": null,
-        "sc": null,
-        "resp": false,
-        "am": [],
+        "sc": "No",
+        "resp": true,
+        "am": [
+          "Community Room",
+          "Laundry Room",
+          "Off-Street Parking",
+          "On-Site Library"
+        ],
+        "other": [],
+        "label": "Main"
+      }
+    ]
+  },
+  {
+    "code": "REID",
+    "name": "Reid Manor",
+    "addr": "228 Kingsley St, Buffalo, NY 14208",
+    "state": "NY",
+    "type": "Senior Site",
+    "logo": null,
+    "b": [
+      {
+        "phone": "716-885-5455",
+        "total": 50,
+        "mix": [
+          [
+            "1-bedroom",
+            50,
+            null
+          ]
+        ],
+        "mr": "None",
+        "ada": "None",
+        "dis": null,
+        "util": null,
+        "sc": "Yes",
+        "resp": true,
+        "am": [
+          "Community Room",
+          "Laundry Room",
+          "Off-Street Parking"
+        ],
         "other": [],
         "label": "Main"
       }
@@ -4161,9 +4235,14 @@
         "ada": null,
         "dis": null,
         "util": null,
-        "sc": null,
-        "resp": false,
-        "am": [],
+        "sc": "No",
+        "resp": true,
+        "am": [
+          "Community Room",
+          "Laundry Room",
+          "Off-Street Parking",
+          "Fitness Center"
+        ],
         "other": [],
         "label": "Main"
       }
@@ -4679,7 +4758,7 @@
         "mr": "Yes (1)",
         "ada": "5",
         "dis": "No",
-        "util": "Partial: not listed",
+        "util": "Partial: ",
         "sc": "Yes",
         "resp": true,
         "am": [
@@ -4822,9 +4901,12 @@
         "ada": null,
         "dis": null,
         "util": null,
-        "sc": null,
-        "resp": false,
-        "am": [],
+        "sc": "No",
+        "resp": true,
+        "am": [
+          "Community Room",
+          "Laundry Room"
+        ],
         "other": [],
         "label": "Main"
       }
@@ -4917,7 +4999,7 @@
     "addr": "7199 Brant Place, Philadelphia, PA 19153",
     "state": "PA",
     "type": "Senior Site",
-    "logo": null,
+    "logo": "House Only",
     "b": [
       {
         "phone": "215-365-1828",
@@ -4934,13 +5016,16 @@
             "446"
           ]
         ],
-        "mr": null,
-        "ada": null,
-        "dis": null,
-        "util": null,
-        "sc": null,
-        "resp": false,
-        "am": [],
+        "mr": "None",
+        "ada": "None",
+        "dis": "10%",
+        "util": "Full utilities",
+        "sc": "No",
+        "resp": true,
+        "am": [
+          "Community Room",
+          "Laundry Room"
+        ],
         "other": [],
         "label": "Main"
       }
@@ -5128,9 +5213,13 @@
         "ada": null,
         "dis": null,
         "util": null,
-        "sc": null,
-        "resp": false,
-        "am": [],
+        "sc": "No",
+        "resp": true,
+        "am": [
+          "Community Room",
+          "Laundry Room",
+          "Off-Street Parking"
+        ],
         "other": [],
         "label": "Main"
       }
@@ -5165,7 +5254,11 @@
         "util": null,
         "sc": "Yes",
         "resp": true,
-        "am": [],
+        "am": [
+          "Community Room",
+          "Laundry Room",
+          "Off-Street Parking"
+        ],
         "other": [],
         "addr": "501 Edwin Neill Way, Hammond, LA 70403",
         "label": "1"
@@ -5186,7 +5279,11 @@
         "util": null,
         "sc": "Yes",
         "resp": true,
-        "am": [],
+        "am": [
+          "Community Room",
+          "Laundry Room",
+          "Off-Street Parking"
+        ],
         "other": [],
         "addr": "501 Edwin Neill Way, Hammond, LA 70403",
         "label": "2"
@@ -5222,7 +5319,11 @@
         "util": null,
         "sc": "Yes",
         "resp": true,
-        "am": [],
+        "am": [
+          "Community Room",
+          "Laundry Room",
+          "Off-Street Parking"
+        ],
         "other": [],
         "addr": "1810 N Cary Avenue, Jennings, LA 70546",
         "label": "1"
@@ -5243,7 +5344,11 @@
         "util": null,
         "sc": "Yes",
         "resp": true,
-        "am": [],
+        "am": [
+          "Community Room",
+          "Laundry Room",
+          "Off-Street Parking"
+        ],
         "other": [],
         "addr": "1810 N Cary Avenue, Jennings, LA 70546",
         "label": "2"
@@ -5311,7 +5416,11 @@
         "util": null,
         "sc": "Yes",
         "resp": true,
-        "am": [],
+        "am": [
+          "Community Room",
+          "Laundry Room",
+          "Off-Street Parking"
+        ],
         "other": [],
         "label": "Main"
       }
@@ -5346,7 +5455,11 @@
         "util": null,
         "sc": "Yes",
         "resp": true,
-        "am": [],
+        "am": [
+          "Community Room",
+          "Laundry Room",
+          "Off-Street Parking"
+        ],
         "other": [],
         "addr": "2301 Idaho Avenue, Kenner, LA 70062",
         "label": "1"
@@ -5367,7 +5480,11 @@
         "util": null,
         "sc": "Yes",
         "resp": true,
-        "am": [],
+        "am": [
+          "Community Room",
+          "Laundry Room",
+          "Off-Street Parking"
+        ],
         "other": [],
         "addr": "2301 Idaho Avenue, Kenner, LA 70062",
         "label": "2"
