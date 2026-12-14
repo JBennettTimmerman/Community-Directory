@@ -5184,10 +5184,10 @@
         "max": 535
       }
     },
-    "market_rate_units": null,
-    "ada_units": null,
-    "disability_pct": null,
-    "utilities": null,
+    "market_rate_units": "None",
+    "ada_units": "None",
+    "disability_pct": "No",
+    "utilities": "Partial: Water, Sewer, Trash. Electricity not covered",
     "service_coordinator": "Yes",
     "fair_housing_logo": "House Only",
     "amenities": [
@@ -5221,16 +5221,20 @@
         "max": 535
       }
     },
-    "market_rate_units": null,
-    "ada_units": null,
-    "disability_pct": null,
-    "utilities": null,
+    "market_rate_units": "Yes (2B Unit)",
+    "ada_units": "None",
+    "disability_pct": "No",
+    "utilities": "Partial: Water, Sewer, Trash. Electricity not covered",
     "service_coordinator": "Yes",
-    "fair_housing_logo": "House Only",
+    "fair_housing_logo": "Wheelchair & House",
     "amenities": [
       "Community Room",
       "Laundry Room",
-      "Off-Street Parking"
+      "Off-Street Parking",
+      "On-Site Library",
+      "Game Room",
+      "Fitness Center",
+      "Computer/Business Room"
     ],
     "other_amenities": [],
     "survey_completed": true
@@ -5253,16 +5257,20 @@
         "max": 535
       }
     },
-    "market_rate_units": null,
-    "ada_units": null,
-    "disability_pct": null,
-    "utilities": null,
+    "market_rate_units": "Yes (2B Unit)",
+    "ada_units": "None",
+    "disability_pct": "No",
+    "utilities": "Full utilities",
     "service_coordinator": "Yes",
-    "fair_housing_logo": "House Only",
+    "fair_housing_logo": "Wheelchair & House",
     "amenities": [
       "Community Room",
       "Laundry Room",
-      "Off-Street Parking"
+      "Off-Street Parking",
+      "On-Site Library",
+      "Game Room",
+      "Fitness Center",
+      "Computer/Business Room"
     ],
     "other_amenities": [],
     "survey_completed": true

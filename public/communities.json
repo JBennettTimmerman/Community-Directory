@@ -5410,10 +5410,10 @@
             "535"
           ]
         ],
-        "mr": null,
-        "ada": null,
-        "dis": null,
-        "util": null,
+        "mr": "None",
+        "ada": "None",
+        "dis": "No",
+        "util": "Partial: Water, Sewer, Trash. Electricity not covered",
         "sc": "Yes",
         "resp": true,
         "am": [
@@ -5432,7 +5432,7 @@
     "addr": "2301 Idaho Avenue, Kenner, LA 70062",
     "state": "LA",
     "type": "Senior Site",
-    "logo": "House Only",
+    "logo": "Wheelchair & House",
     "b": [
       {
         "phone": "504-469-4056",
@@ -5449,16 +5449,20 @@
             "535"
           ]
         ],
-        "mr": null,
-        "ada": null,
-        "dis": null,
-        "util": null,
+        "mr": "Yes (2B Unit)",
+        "ada": "None",
+        "dis": "No",
+        "util": "Partial: Water, Sewer, Trash. Electricity not covered",
         "sc": "Yes",
         "resp": true,
         "am": [
           "Community Room",
           "Laundry Room",
-          "Off-Street Parking"
+          "Off-Street Parking",
+          "On-Site Library",
+          "Game Room",
+          "Fitness Center",
+          "Computer/Business Room"
         ],
         "other": [],
         "addr": "2301 Idaho Avenue, Kenner, LA 70062",
@@ -5474,16 +5478,20 @@
             "535"
           ]
         ],
-        "mr": null,
-        "ada": null,
-        "dis": null,
-        "util": null,
+        "mr": "Yes (2B Unit)",
+        "ada": "None",
+        "dis": "No",
+        "util": "Full utilities",
         "sc": "Yes",
         "resp": true,
         "am": [
           "Community Room",
           "Laundry Room",
-          "Off-Street Parking"
+          "Off-Street Parking",
+          "On-Site Library",
+          "Game Room",
+          "Fitness Center",
+          "Computer/Business Room"
         ],
         "other": [],
         "addr": "2301 Idaho Avenue, Kenner, LA 70062",
